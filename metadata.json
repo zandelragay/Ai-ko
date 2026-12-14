@@ -1,0 +1,6 @@
+{
+  "name": "NEON Studio",
+  "description": "AI-powered app and 2D/3D game builder with hybrid online and downloadable local models, live sandbox preview, auto-error healing, and free publishing.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
